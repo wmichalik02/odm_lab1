@@ -1,0 +1,44 @@
+Wariant: bez transpozycji
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.415587476000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.118095636000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.072874080000000
+
+Wariant: bez transpozycji
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 9.623167497000001
+
+Liczba watkow: 4
+Czas w sekundach: 2.541010536000000
+
+Liczba watkow: 8
+Czas w sekundach: 1.173130820000000
+
+Wariant: z transpozycja
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.216191279000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.079149638000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.039351015000000
+
+Wariant: z transpozycja
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 1.959730370000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.494089526000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.262948050000000
+

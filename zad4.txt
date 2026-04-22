@@ -1,0 +1,66 @@
+Wariant: bez pragma omp simd
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.149778455000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.044440825000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.026043324000000
+
+Wariant: bez pragma omp simd
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 2.365689253000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.787093744000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.441920644000000
+
+Wariant: z pragma omp simd
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.127440812000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.047908396000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.029253543000000
+
+Wariant: z pragma omp simd
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 2.340871593000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.764487036000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.396536073000000
+
+Wariant: wektoryzacja z transpozycja
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.149095626000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.044473744000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.027315262000000
+
+Wariant: wektoryzacja z transpozycja
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 2.229443948000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.741271646000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.444451502000000
+

@@ -1,0 +1,88 @@
+Wariant: statyczna
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.226155171000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.072660206000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.039578232000000
+
+Wariant: statyczna
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 3.249870481000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.793072273000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.390461846000000
+
+Wariant: dynamiczna
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 16.482130509000001
+
+Liczba watkow: 4
+Czas w sekundach: 4.229314275000000
+
+Liczba watkow: 8
+Czas w sekundach: 2.059531425000000
+
+Wariant: dynamiczna
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.699712191000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.184384757000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.098478532000000
+
+Wariant: dynamiczna liniowa
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.412437662000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.121173739000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.065612572000000
+
+Wariant: dynamiczna liniowa
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 10.155695336000001
+
+Liczba watkow: 4
+Czas w sekundach: 2.681081111000000
+
+Liczba watkow: 8
+Czas w sekundach: 1.320299696000000
+
+Wariant: aligned_alloc
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.418105725000000
+
+Liczba watkow: 4
+Czas w sekundach: 0.130751018000000
+
+Liczba watkow: 8
+Czas w sekundach: 0.065488800000000
+
+Wariant: aligned_alloc
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 7.944898156000000
+
+Liczba watkow: 4
+Czas w sekundach: 2.046697364000000
+
+Liczba watkow: 8
+Czas w sekundach: 1.065167014000000
+

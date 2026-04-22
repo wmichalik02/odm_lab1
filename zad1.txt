@@ -1,0 +1,66 @@
+Zadanie 1.
+Sekwencyjnie: 
+Macierz: 1000 x 1000
+Czas w sekundach: 0.228082556000000
+
+Zadanie 1.
+Sekwencyjnie: 
+Macierz: 2000 x 2000
+Czas w sekundach: 3.239720422000000
+
+Zadanie 1.
+g++
+
+Rownolegle
+Macierz 1000 x 1000
+Liczba watkow: 1
+Czas w sekundach: 0.239364570000000
+
+Rownolegle
+Macierz 1000 x 1000
+Liczba watkow: 2
+Czas w sekundach: 0.114776381000000
+
+Rownolegle
+Macierz 1000 x 1000
+Liczba watkow: 4
+Czas w sekundach: 0.061494473000000
+
+Rownolegle
+Macierz 1000 x 1000
+Liczba watkow: 8
+Czas w sekundach: 0.039361812000000
+
+Rownolegle
+Macierz 1000 x 1000
+Liczba watkow: 16
+Czas w sekundach: 0.026765046000000
+
+Zadanie 1.
+g++
+
+Rownolegle
+Macierz 2000 x 2000
+Liczba watkow: 1
+Czas w sekundach: 3.140900426000000
+
+Rownolegle
+Macierz 2000 x 2000
+Liczba watkow: 2
+Czas w sekundach: 1.595355852000000
+
+Rownolegle
+Macierz 2000 x 2000
+Liczba watkow: 4
+Czas w sekundach: 0.875803498000000
+
+Rownolegle
+Macierz 2000 x 2000
+Liczba watkow: 8
+Czas w sekundach: 0.443983620000000
+
+Rownolegle
+Macierz 2000 x 2000
+Liczba watkow: 16
+Czas w sekundach: 0.344984866000000
+
